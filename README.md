@@ -108,7 +108,7 @@ class Nitish:
 
 <p>
   <a href="https://github.com/codeWithNitish01"><img src="https://img.shields.io/badge/GitHub-codeWithNitish01-0d0d0d?style=for-the-badge&logo=github&logoColor=ffffff&labelColor=7a0000" alt="GitHub" /></a>
-  <a href="https://zenvoy.in"><img src="https://img.shields.io/badge/Website-zenvoy.in-0d0d0d?style=for-the-badge&logo=googlechrome&logoColor=ffb000&labelColor=7a0000" alt="zenvoy.in" /></a>
+  <a href="https://zenvoy.in"><img src="https://img.shields.io/badge/Website-zenvoy.in-0d0d0d?style=for-the-badge&labelColor=7a0000" alt="zenvoy.in" /></a>
   <a href="https://github.com/codeWithNitish01/OpenUltron"><img src="https://img.shields.io/badge/Star-Open%20Ultron-0d0d0d?style=for-the-badge&logo=github&logoColor=ffb000&labelColor=7a0000" alt="Star Open Ultron" /></a>
 </p>
 
