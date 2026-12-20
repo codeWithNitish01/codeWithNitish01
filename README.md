@@ -93,9 +93,6 @@ class Nitish:
   <img src="https://streak-stats.demolab.com/?user=codeWithNitish01&background=0D0D0D&ring=FF2B2B&fire=FFB000&currStrNum=FFFFFF&sideNums=FFFFFF&currStrLabel=FF2B2B&sideLabels=FFB000&dates=9E9E9E&stroke=3A0000&hide_border=true" alt="Contribution streak" />
 </p>
 
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=codeWithNitish01&bg_color=0d0d0d&color=e6e6e6&line=ff2b2b&point=ffb000&area=true&area_color=7a0000&hide_border=true" width="100%" alt="Contribution graph" />
-</p>
 
 <p align="center">
   <picture>
