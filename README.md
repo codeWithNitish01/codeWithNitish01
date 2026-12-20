@@ -1,11 +1,11 @@
 <!-- Header -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d0d0d,50:7a0000,100:ff2b2b&height=190&section=header&text=Nitish&fontSize=64&fontColor=ffffff&fontAlignY=36&desc=Guidewire%20developer%20by%20day%20%C2%B7%20open-source%20AI%20builder%20by%20night&descSize=17&descAlignY=58&descAlign=50" width="100%" alt="Nitish" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d0d0d,50:7a0000,100:ff2b2b&height=190&section=header&text=Nitish&fontSize=64&fontColor=ffffff&fontAlignY=36&desc=Founder%20of%20Zenvoy%20%C2%B7%20Guidewire%20developer%20%C2%B7%20open-source%20AI%20builder&descSize=17&descAlignY=58&descAlign=50" width="100%" alt="Nitish" />
 </p>
 
 <p align="center">
   <a href="https://github.com/codeWithNitish01">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=900&color=FF2B2B&center=true&vCenter=true&width=640&lines=Creator+of+Open+Ultron+%E2%9A%A1+2%2C000%2B+stars;Voice+AI+that+answers+only+you;9+years+of+Guidewire+PolicyCenter+%2B+Gosu;Local-first.+Private.+%240." alt="Typing intro" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=900&color=FF2B2B&center=true&vCenter=true&width=640&lines=Creator+of+Open+Ultron+%E2%9A%A1+2%2C000%2B+stars;Founder+of+Zenvoy+%F0%9F%9A%9A+freight+bill+audit;Voice+AI+that+answers+only+you;9+years+of+Guidewire+PolicyCenter+%2B+Gosu;Local-first.+Private.+%240." alt="Typing intro" />
   </a>
 </p>
 
@@ -25,13 +25,14 @@ class Nitish:
     day_job    = "Guidewire PolicyCenter configuration in Gosu (~9 years)"
     night_job  = "Building open-source, local-first AI for everyday PCs"
     flagship   = "Open Ultron: a free voice assistant + Pilot, an AI that drives your PC"
+    founder_of = "Zenvoy (zenvoy.in): freight bill audit for shippers"
     believes   = ["your data stays on your machine", "great tools should cost $0"]
     open_to    = ["Guidewire freelance work", "open-source collaborations"]
 ```
 
 ---
 
-### 🔴 Featured project
+### 🔴 Featured project: Open Ultron
 
 <p align="center">
   <a href="https://github.com/codeWithNitish01/OpenUltron">
@@ -60,6 +61,21 @@ class Nitish:
 | <img src="https://raw.githubusercontent.com/codeWithNitish01/OpenUltron/main/assets/ultron-demo.gif" width="360" alt="Ultron orb demo" /> | <img src="https://raw.githubusercontent.com/codeWithNitish01/OpenUltron/main/assets/pilot-demo.gif" width="360" alt="Pilot mode demo" /> |
 
 **Highlights:** 2,000+ stars and 300+ forks in its first month · community contributors · offline wake word · local Whisper speech · Ollama fallback · Apache-2.0
+
+---
+
+### 🚚 Founder: Zenvoy
+
+<p align="center">
+  <b>Freight bill audit for shippers.</b><br/>
+  Zenvoy checks carrier invoices for overcharges and billing errors, so shippers pay only what they owe. Built for B2B and LTL shippers first.
+</p>
+
+<p align="center">
+  <a href="https://zenvoy.in"><img src="https://img.shields.io/static/v1?label=Visit&message=zenvoy.in&color=0d0d0d&style=for-the-badge&labelColor=7a0000" alt="Visit zenvoy.in" /></a>
+  <img src="https://img.shields.io/static/v1?label=Role&message=Founder&color=0d0d0d&style=for-the-badge&labelColor=7a0000" alt="Founder" />
+  <img src="https://img.shields.io/static/v1?label=Industry&message=Logistics&color=0d0d0d&style=for-the-badge&labelColor=7a0000" alt="Logistics" />
+</p>
 
 ---
 
