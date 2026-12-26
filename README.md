@@ -64,6 +64,19 @@ class Nitish:
 
 ---
 
+### 🧬 New project: HookDNA
+
+<p align="center">
+  <a href="https://github.com/codeWithNitish01/HookDNA"><img src="https://raw.githubusercontent.com/codeWithNitish01/HookDNA/main/docs/img/week.gif" width="560" alt="HookDNA planning a week of videos" /></a>
+</p>
+
+<p align="center">
+  <b>Find out which hooks work on your channel. Then get next week's videos planned around them.</b><br/>
+  Free and open source, for faceless Shorts, Reels and TikTok channels. <a href="https://codewithnitish01.github.io/HookDNA/?demo">Try it in your browser</a>.
+</p>
+
+---
+
 ### 🚚 Founder: Zenvoy
 
 <p align="center">
