@@ -5,7 +5,7 @@
 
 <p align="center">
   <a href="https://github.com/codeWithNitish01">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=900&color=FF2B2B&center=true&vCenter=true&width=640&lines=Creator+of+Open+Ultron+%E2%9A%A1+2%2C000%2B+stars;Founder+of+Zenvoy+%F0%9F%9A%9A+freight+bill+audit;Voice+AI+that+answers+only+you;9+years+of+Guidewire+PolicyCenter+%2B+Gosu;Local-first.+Private.+%240." alt="Typing intro" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=900&color=FF2B2B&center=true&vCenter=true&width=640&lines=Creator+of+Open+Ultron+%E2%9A%A1+6%2C600%2B+stars;Founder+of+Zenvoy+%F0%9F%9A%9A+freight+bill+audit;Voice+AI+that+answers+only+you;9+years+of+Guidewire+PolicyCenter+%2B+Gosu;Local-first.+Private.+%240." alt="Typing intro" />
   </a>
 </p>
 
